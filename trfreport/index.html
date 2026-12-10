@@ -169,10 +169,14 @@
 
     async function getPayloadBuf() {
       if (payloadBufCache) return payloadBufCache;
-      const res = await fetch('./payload.enc', { cache: 'no-cache' });
+      const res = await fetch('./payload.enc?t=' + Date.now(), { cache: 'no-store' });
       if (!res.ok) throw new Error('Unable to load encrypted report.');
       payloadBufCache = new Uint8Array(await res.arrayBuffer());
       return payloadBufCache;
+    }
+
+    function bytesToHex(bytes) {
+      return Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
     }
 
     async function deriveKey(password, salt) {
@@ -199,17 +203,18 @@
 
     async function decryptAndMount(aesKey) {
       const buf = await getPayloadBuf();
+      const saltHex = bytesToHex(buf.slice(0, 16));
       const iv = buf.slice(16, 28);
       const data = buf.slice(28);
       const plainBuf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, aesKey, data);
       const bundle = JSON.parse(new TextDecoder().decode(plainBuf));
 
-      // Decrypt all gallery images in parallel into Blob URLs
+      // Decrypt all gallery images in parallel into Blob URLs (cache-busted by build salt)
       const manifest = Array.isArray(bundle.manifest) ? bundle.manifest : [];
       const decryptedManifest = await Promise.all(
         manifest.map(async (item) => {
           try {
-            const imgRes = await fetch('./images/' + encodeURIComponent(item.file) + '.enc', { cache: 'force-cache' });
+            const imgRes = await fetch('./images/' + encodeURIComponent(item.file) + '.enc?v=' + saltHex, { cache: 'no-cache' });
             if (!imgRes.ok) return item;
             const enc = new Uint8Array(await imgRes.arrayBuffer());
             const imgIv = enc.slice(0, 12);
@@ -222,11 +227,11 @@
         })
       );
 
-      // Persist session key for tab reloads
+      // Persist session key + salt for tab reloads
       try {
         const exported = await crypto.subtle.exportKey('raw', aesKey);
         const b64 = btoa(String.fromCharCode(...new Uint8Array(exported)));
-        sessionStorage.setItem(SESSION_KEY, b64);
+        sessionStorage.setItem(SESSION_KEY, JSON.stringify({ saltHex, b64 }));
       } catch (_) {}
 
       // Mount decrypted report cleanly
@@ -271,14 +276,26 @@
       }
     });
 
-    // Auto-resume if already unlocked in this browser tab
+    // Auto-resume if already unlocked in this browser tab (and salt matches latest deploy)
     (async () => {
       try {
-        const saved = sessionStorage.getItem(SESSION_KEY);
-        if (!saved) return;
+        const rawSaved = sessionStorage.getItem(SESSION_KEY);
+        if (!rawSaved) return;
+        const parsed = JSON.parse(rawSaved);
+        if (!parsed || !parsed.b64 || !parsed.saltHex) {
+          sessionStorage.removeItem(SESSION_KEY);
+          return;
+        }
         submitBtn.disabled = true;
         submitBtn.textContent = 'Opening…';
-        const key = await importStoredKey(saved);
+        const buf = await getPayloadBuf();
+        if (bytesToHex(buf.slice(0, 16)) !== parsed.saltHex) {
+          sessionStorage.removeItem(SESSION_KEY);
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Unlock Report →';
+          return;
+        }
+        const key = await importStoredKey(parsed.b64);
         await decryptAndMount(key);
       } catch (_) {
         sessionStorage.removeItem(SESSION_KEY);
