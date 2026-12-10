@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Bitcoin Park — 2026 Progress Report</title>
+  <link rel="icon" type="image/svg+xml" href="./brand/bp-favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style id="gate-styles">
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #0E1911;
+      color: #F4F1EA;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .gate-stage {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 20px;
+      background-image: radial-gradient(circle at 50% 0%, rgba(212, 147, 104, 0.14), transparent 58%);
+    }
+    .gate-card {
+      width: 100%;
+      max-width: 440px;
+      background: #162A1B;
+      border: 1px solid rgba(212, 147, 104, 0.28);
+      border-radius: 10px;
+      padding: 40px 34px 36px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+    .gate-logo {
+      display: block;
+      margin: 0 auto 24px;
+      height: auto;
+      max-width: 190px;
+    }
+    .gate-kicker {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 11px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: #D49368;
+      margin: 0 0 10px;
+    }
+    .gate-title {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1.12;
+      margin: 0 0 12px;
+      letter-spacing: -0.015em;
+    }
+    .gate-sub {
+      font-size: 14px;
+      line-height: 1.55;
+      color: rgba(244, 241, 234, 0.68);
+      margin: 0 0 26px;
+    }
+    .gate-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-align: left;
+    }
+    .gate-label {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(244, 241, 234, 0.68);
+    }
+    .gate-input {
+      width: 100%;
+      padding: 13px 14px;
+      border-radius: 6px;
+      border: 1px solid rgba(212, 147, 104, 0.28);
+      background: rgba(9, 18, 12, 0.62);
+      color: #F4F1EA;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .gate-input:focus {
+      border-color: #D49368;
+      box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.06);
+    }
+    .gate-btn {
+      margin-top: 4px;
+      width: 100%;
+      padding: 13px 18px;
+      border: none;
+      border-radius: 6px;
+      background: #D49368;
+      color: #111E14;
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: opacity 0.16s ease, transform 0.12s ease;
+    }
+    .gate-btn:hover { opacity: 0.92; }
+    .gate-btn:active { transform: translateY(1px); }
+    .gate-btn:disabled { opacity: 0.6; cursor: wait; }
+    .gate-error {
+      min-height: 20px;
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: #F87171;
+      text-align: center;
+    }
+    .gate-foot {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 10.5px;
+      letter-spacing: 0.06em;
+      color: rgba(244, 241, 234, 0.68);
+    }
+  </style>
+</head>
+<body>
+  <div class="gate-stage" id="gate-root">
+    <div class="gate-card">
+      <img src="./brand/bp-primary-white.svg" alt="Bitcoin Park" class="gate-logo" width="168" height="34" />
+      <p class="gate-kicker">Prepared for TRF / Demo Lab · 2026</p>
+      <h1 class="gate-title">2026 Progress Report</h1>
+      <p class="gate-sub">Enter the access password to open this private digital edition.</p>
+      <form class="gate-form" id="gate-form" autocomplete="off">
+        <label class="gate-label" for="gate-pw">Access Password</label>
+        <input
+          type="password"
+          id="gate-pw"
+          class="gate-input"
+          placeholder="Enter password"
+          required
+          autofocus
+          autocomplete="current-password"
+        />
+        <button type="submit" class="gate-btn" id="gate-submit">Unlock Report →</button>
+        <p class="gate-error" id="gate-error" role="alert" aria-live="polite"></p>
+      </form>
+      <div class="gate-foot">AES-256-GCM Encrypted · Private Grant Report</div>
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    const PBKDF2_ITERS = 200000;
+    const SESSION_KEY = "bp_trf_2026_key";
+    const form = document.getElementById('gate-form');
+    const pwInput = document.getElementById('gate-pw');
+    const submitBtn = document.getElementById('gate-submit');
+    const errEl = document.getElementById('gate-error');
+
+    let payloadBufCache = null;
+
+    async function getPayloadBuf() {
+      if (payloadBufCache) return payloadBufCache;
+      const res = await fetch('./payload.enc', { cache: 'no-cache' });
+      if (!res.ok) throw new Error('Unable to load encrypted report.');
+      payloadBufCache = new Uint8Array(await res.arrayBuffer());
+      return payloadBufCache;
+    }
+
+    async function deriveKey(password, salt) {
+      const baseKey = await crypto.subtle.importKey(
+        'raw',
+        new TextEncoder().encode(password),
+        'PBKDF2',
+        false,
+        ['deriveKey']
+      );
+      return crypto.subtle.deriveKey(
+        { name: 'PBKDF2', salt, iterations: PBKDF2_ITERS, hash: 'SHA-256' },
+        baseKey,
+        { name: 'AES-GCM', length: 256 },
+        true,
+        ['decrypt']
+      );
+    }
+
+    async function importStoredKey(b64) {
+      const raw = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+      return crypto.subtle.importKey('raw', raw, { name: 'AES-GCM' }, false, ['decrypt']);
+    }
+
+    async function decryptAndMount(aesKey) {
+      const buf = await getPayloadBuf();
+      const iv = buf.slice(16, 28);
+      const data = buf.slice(28);
+      const plainBuf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, aesKey, data);
+      const bundle = JSON.parse(new TextDecoder().decode(plainBuf));
+
+      // Decrypt all gallery images in parallel into Blob URLs
+      const manifest = Array.isArray(bundle.manifest) ? bundle.manifest : [];
+      const decryptedManifest = await Promise.all(
+        manifest.map(async (item) => {
+          try {
+            const imgRes = await fetch('./images/' + encodeURIComponent(item.file) + '.enc', { cache: 'force-cache' });
+            if (!imgRes.ok) return item;
+            const enc = new Uint8Array(await imgRes.arrayBuffer());
+            const imgIv = enc.slice(0, 12);
+            const imgPlain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: imgIv }, aesKey, enc.slice(12));
+            const blobUrl = URL.createObjectURL(new Blob([imgPlain], { type: 'image/jpeg' }));
+            return Object.assign({}, item, { src: blobUrl });
+          } catch (_) {
+            return item;
+          }
+        })
+      );
+
+      // Persist session key for tab reloads
+      try {
+        const exported = await crypto.subtle.exportKey('raw', aesKey);
+        const b64 = btoa(String.fromCharCode(...new Uint8Array(exported)));
+        sessionStorage.setItem(SESSION_KEY, b64);
+      } catch (_) {}
+
+      // Mount decrypted report cleanly
+      window.__TRF_MANIFEST__ = decryptedManifest;
+      document.title = bundle.title || document.title;
+
+      const gateStyle = document.getElementById('gate-styles');
+      if (gateStyle) gateStyle.remove();
+
+      const reportStyle = document.createElement('style');
+      reportStyle.id = 'report-styles';
+      reportStyle.textContent = bundle.css;
+      document.head.appendChild(reportStyle);
+
+      document.body.innerHTML = bundle.bodyHtml;
+      window.scrollTo(0, 0);
+
+      // Execute decrypted interactive booklet script
+      const runner = new Function(bundle.js);
+      runner();
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const pw = pwInput.value.trim();
+      if (!pw) return;
+      errEl.textContent = '';
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Unlocking…';
+
+      try {
+        const buf = await getPayloadBuf();
+        const salt = buf.slice(0, 16);
+        const key = await deriveKey(pw, salt);
+        await decryptAndMount(key);
+      } catch (err) {
+        errEl.textContent = 'Incorrect password. Please try again.';
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Unlock Report →';
+        pwInput.focus();
+        pwInput.select();
+      }
+    });
+
+    // Auto-resume if already unlocked in this browser tab
+    (async () => {
+      try {
+        const saved = sessionStorage.getItem(SESSION_KEY);
+        if (!saved) return;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Opening…';
+        const key = await importStoredKey(saved);
+        await decryptAndMount(key);
+      } catch (_) {
+        sessionStorage.removeItem(SESSION_KEY);
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Unlock Report →';
+      }
+    })();
+  })();
+  </script>
+</body>
+</html>
