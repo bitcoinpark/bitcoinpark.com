@@ -163,16 +163,27 @@
   (function () {
     const PBKDF2_ITERS = 200000;
     const SESSION_KEY = "bp_trf_2026_key";
+    const GATED_BASE = "https://dbrzha4vntana.cloudfront.net/gated";
     const form = document.getElementById('gate-form');
     const pwInput = document.getElementById('gate-pw');
     const submitBtn = document.getElementById('gate-submit');
     const errEl = document.getElementById('gate-error');
 
     let payloadBufCache = null;
+    let activeBase = GATED_BASE;
+
+    async function fetchWithFallback(path, query, cacheMode) {
+      try {
+        const res = await fetch(activeBase + path + query, { cache: cacheMode, mode: 'cors' });
+        if (res.ok) return res;
+      } catch (_) {}
+      activeBase = '.';
+      return fetch('.' + path + query, { cache: cacheMode });
+    }
 
     async function getPayloadBuf() {
       if (payloadBufCache) return payloadBufCache;
-      const res = await fetch('./payload.enc?t=' + Date.now(), { cache: 'no-store' });
+      const res = await fetchWithFallback('/payload.enc', '?t=' + Date.now(), 'no-store');
       if (!res.ok) throw new Error('Unable to load encrypted report.');
       payloadBufCache = new Uint8Array(await res.arrayBuffer());
       return payloadBufCache;
@@ -217,7 +228,7 @@
       const decryptedManifest = await Promise.all(
         manifest.map(async (item) => {
           try {
-            const imgRes = await fetch('./images/' + encodeURIComponent(item.file) + '.enc?v=' + saltHex, { cache: 'no-cache' });
+            const imgRes = await fetchWithFallback('/images/' + encodeURIComponent(item.file) + '.enc', '?v=' + saltHex, 'no-cache');
             if (!imgRes.ok) return item;
             const enc = new Uint8Array(await imgRes.arrayBuffer());
             const imgIv = enc.slice(0, 12);
