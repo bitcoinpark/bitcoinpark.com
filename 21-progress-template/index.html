@@ -6,27 +6,33 @@
   <title>Grant Progress Report</title>
   <meta name="description" content="An editable grant reporting template prepared for XXI Labs. All activities, results and figures are illustrative.">
   <meta name="theme-color" content="#131110">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#summary">Skip to executive summary</a>
+  <a class="skip-link" href="#summary">Skip to Summary &amp; Pictures</a>
   <header class="site-header">
     <div class="header-inner">
       <a class="lockup" href="#cover" aria-label="XXI Labs, back to cover">XXI <span>LABS</span></a>
       <p class="notice">Template <span>•</span> Illustrative content</p>
-      <a class="contents-link" href="#contents">Contents ↑</a>
+      <nav class="quick-jumps" aria-label="Report pages">
+        <a href="#cover">Cover</a>
+        <a href="#summary">Summary &amp; Pictures</a>
+        <a href="#page-1">Page 01</a>
+        <a href="#page-2">Page 02</a>
+      </nav>
       <button class="action print" type="button" hidden>
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/>
         </svg>
-        Print / Save PDF
+        <span>Print<span class="action-extra"> / Save PDF</span></span>
       </button>
       <a class="action download" href="report-template.md" download="report-template.md">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
         </svg>
-        Download template
+        <span>Download<span class="action-extra"> template</span></span>
       </a>
     </div>
     <div class="reading-progress" aria-hidden="true"></div>
@@ -34,6 +40,7 @@
 
   <main>
     <section class="cover-stage" id="cover" aria-labelledby="report-title">
+      <p class="notice">Template <span>•</span> Illustrative content</p>
       <div class="cover-layout">
         <div class="book-stage">
           <div class="hardcover">
@@ -51,15 +58,15 @@
         <nav class="contents" id="contents" aria-labelledby="contents-heading">
           <h2 id="contents-heading">Contents</h2>
           <ol role="list">
-            <li><a href="#summary">Executive summary</a></li>
-            <li><a href="#milestones">Milestones &amp; activities</a></li>
-            <li><a href="#outputs">Output metrics</a></li>
-            <li><a href="#outcomes">Outcomes &amp; voices</a></li>
-            <li><a href="#budget">Budget, timing &amp; capacity</a></li>
-            <li><a href="#plan">Lessons &amp; next-period plan</a></li>
-            <li><a href="#community">Community &amp; reach</a></li>
-            <li><a href="#pictures">Pictures &amp; evidence</a></li>
-            <li><a href="#documentation">Supporting documentation</a></li>
+            <li><a href="#summary">Summary &amp; Pictures</a></li>
+            <li><a href="#milestones"><span>01</span> Milestones &amp; Activities</a></li>
+            <li><a href="#outputs"><span>02</span> Output Metrics</a></li>
+            <li><a href="#outcomes"><span>03</span> Outcomes &amp; Voices</a></li>
+            <li><a href="#challenges"><span>04</span> Challenges Overcome</a></li>
+            <li><a href="#plan"><span>05</span> Main Insights &amp; Next-Period Plan</a></li>
+            <li><a href="#community"><span>06</span> Community &amp; Additional KPIs</a></li>
+            <li><a href="#budget">Grant Financials &amp; Allocation Summary</a></li>
+            <li><a href="#documentation">Supporting Documentation / Colophon</a></li>
           </ol>
           <a class="action open-book" href="#summary">Open report
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
@@ -76,167 +83,46 @@
     </section>
 
     <div class="reading-desk">
-      <article class="book-page" id="page-1" aria-labelledby="progress-title">
+      <article class="book-page" id="summary" aria-labelledby="summary-title">
         <header class="folio">
-          <h2 id="progress-title">Progress &amp; outcomes</h2>
-          <span>01 / 02</span>
+          <h2 id="summary-title">Summary &amp; Pictures</h2>
+          <span>Opening folio</span>
         </header>
 
-        <section id="summary" class="chapter">
-          <h3>Executive summary</h3>
-          <p class="prompt">What did the grant set out to change, what happened this period, and what still needs attention?</p>
-          <p class="lead">We set out to help first-time facilitators run a workshop on their own. We held all four sessions, but reached eight fewer people than planned. A third guide is still in review.</p>
+        <dl class="scope">
+          <div>
+            <dt class="label">Grant Focus</dt>
+            <dd>Help first-time facilitators lead workshops on their own.</dd>
+          </div>
+          <div>
+            <dt class="label">Reporting Scope</dt>
+            <dd>Count our workshops and guides for [Reporting period]. Report partner-hosted events separately.</dd>
+          </div>
+        </dl>
+
+        <section id="executive-summary" class="chapter">
+          <h3>Executive Summary</h3>
+          <p class="prompt">What changed this period? Replace the fictional examples and bracketed fields with approved material.</p>
+          <p class="lead">We held all four workshops and reached 32 people, eight short of our goal. Twelve participants later reported leading an exercise on their own. Two guides are available and a third is in review.</p>
           <dl class="figures">
             <div><dt>Workshops</dt><dd>4</dd></div>
             <div><dt>Participants</dt><dd>32</dd></div>
             <div><dt>Guides published</dt><dd>2</dd></div>
             <div><dt>Follow-up replies</dt><dd>18</dd></div>
           </dl>
-          <p class="note">This fictional workshop series illustrates how to complete the report. Replace every example and bracketed field with material approved for sharing.</p>
-        </section>
-
-        <section id="milestones" class="chapter">
-          <h3>Milestones &amp; activities</h3>
-          <p class="prompt">For each commitment, give the date, status, work completed and reason for any delay.</p>
-          <div class="columns milestones">
-            <div>
-              <span class="label">[Date] · Complete</span>
-              <h4>Test the format</h4>
-              <p>Two practice groups tried the first exercise. We shortened the opening talk to leave more time for practice.</p>
-            </div>
-            <div>
-              <span class="label">[Date] · Complete</span>
-              <h4>Run four workshops</h4>
-              <p>Participants took turns leading an exercise and giving feedback. Evening sessions drew more first-time attendees.</p>
-            </div>
-            <div>
-              <span class="label">[Date] · In review</span>
-              <h4>Publish the guides</h4>
-              <p>We released two guides. Readers flagged unclear instructions in the third, so we scheduled another test.</p>
-            </div>
-          </div>
-        </section>
-
-        <section id="outputs" class="chapter">
-          <h3>Output metrics</h3>
-          <p class="prompt">Match each output to a grant objective. Use the same unit and reporting window for target and actual. Cite a record for each result.</p>
-          <table class="metrics">
-            <caption>Illustrative outputs for [Reporting period]</caption>
-            <thead>
-              <tr><th scope="col">Objective / output</th><th scope="col">Target</th><th scope="col">Actual</th><th scope="col">Evidence</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">Training <span>Workshops held</span></th><td>4</td><td>4</td><td><a href="#doc-a">A · Session log</a></td></tr>
-              <tr><th scope="row">Access <span>Unique participants</span></th><td>40</td><td>32</td><td><a href="#doc-a">A · Attendance tally</a></td></tr>
-              <tr><th scope="row">Resources <span>Guides published</span></th><td>3</td><td>2</td><td><a href="#doc-b">B · Release log</a></td></tr>
-              <tr><th scope="row">Follow-up <span>Survey replies</span></th><td>20</td><td>18</td><td><a href="#doc-c">C · Survey summary</a></td></tr>
-            </tbody>
-          </table>
-          <p class="note">Explain material gaps. In this example, daytime sessions had open seats and the last guide needed another review.</p>
-        </section>
-
-        <section id="outcomes" class="chapter">
-          <h3>Outcomes &amp; voices</h3>
-          <p class="prompt">What changed for participants? Describe how you know, who responded and whose experience may be missing.</p>
-          <p>One month later, 12 of the 18 people who replied said they had led an exercise independently. We don’t know whether the other 14 participants tried it. A follow-up call could help explain what got in the way.</p>
-          <div class="columns voices">
-            <blockquote>
-              <p>“[What can you do now that you couldn’t do before?]”</p>
-              <footer>[Participant role · approved attribution]</footer>
-            </blockquote>
-            <blockquote>
-              <p>“[What made it harder to put the training into practice?]”</p>
-              <footer>[Participant role · approved attribution]</footer>
-            </blockquote>
-          </div>
-          <p class="note">Replace the questions with exact quotes only when you have permission to publish them.</p>
-        </section>
-
-        <footer class="folio">
-          <a href="#contents">↑ Contents</a>
-          <a href="#budget">Stewardship &amp; plans ↓</a>
-        </footer>
-      </article>
-
-      <article class="book-page" id="page-2" aria-labelledby="stewardship-title">
-        <header class="folio">
-          <h2 id="stewardship-title">Stewardship &amp; plans</h2>
-          <span>02 / 02</span>
-        </header>
-
-        <section id="budget" class="chapter">
-          <h3>Budget, timing &amp; capacity</h3>
-          <p class="prompt">Reconcile the award to spending through [Report date]. Identify commitments, timing risks and any change that needs approval.</p>
-          <div class="funding">
-            <p class="label">Illustrative grant to date · USD</p>
-            <dl class="figures">
-              <div><dt>Awarded</dt><dd>$24,000</dd></div>
-              <div><dt>Spent</dt><dd>$13,200</dd></div>
-              <div><dt>Remaining</dt><dd>$10,800</dd></div>
-            </dl>
-            <meter min="0" max="24000" value="13200" aria-label="Share of illustrative award spent">55%</meter>
-            <p class="note">55% spent · 45% remaining</p>
-          </div>
-          <table class="ledger">
-            <caption>Illustrative budget vs. actual spending to date (USD)</caption>
-            <thead>
-              <tr><th scope="col">Category</th><th scope="col">Budget</th><th scope="col">Actual</th><th scope="col">Remaining</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">Facilitation</th><td>$12,000</td><td>$7,200</td><td>$4,800</td></tr>
-              <tr><th scope="row">Space</th><td>$6,000</td><td>$3,600</td><td>$2,400</td></tr>
-              <tr><th scope="row">Materials</th><td>$4,000</td><td>$1,800</td><td>$2,200</td></tr>
-              <tr><th scope="row">Access support</th><td>$2,000</td><td>$600</td><td>$1,400</td></tr>
-            </tbody>
-            <tfoot>
-              <tr><th scope="row">Total</th><td>$24,000</td><td>$13,200</td><td>$10,800</td></tr>
-            </tfoot>
-          </table>
-          <div class="columns">
-            <div>
-              <h4>Payment timing</h4>
-              <p>The final print order will follow the guide review. We expect materials spending to rise next period. Record the payment date and amount in <a href="#doc-d">D · Budget reconciliation</a>.</p>
-            </div>
-            <div>
-              <h4>Team capacity</h4>
-              <p>One facilitator also reviews the guides. We reserved a review day before opening registration for the next round.</p>
-            </div>
-          </div>
-        </section>
-
-        <section id="plan" class="chapter">
-          <h3>Lessons &amp; next-period plan</h3>
-          <p class="prompt">What will you change and why? Assign each step to an owner, give a deadline and say how you will judge success.</p>
-          <p>Evening sessions filled first. We’ll try a later start and keep the same session length so we can compare attendance across time slots.</p>
-          <ol class="next-steps">
-            <li><span>[Owner] · [Due date]</span>Compare first-time attendance at one evening session and one daytime session.</li>
-            <li><span>[Owner] · [Due date]</span>Test the final guide with five readers. Publish once all five can run the exercise without help.</li>
-          </ol>
-          <p class="note">Support requested — [Decision, person responsible and date needed]. Describe any proposed collaboration and state what remains unconfirmed.</p>
-        </section>
-
-        <section id="community" class="chapter">
-          <h3>Community &amp; reach</h3>
-          <p class="prompt">Who took part, who came back and who did you miss? Separate unique people, repeat visits and online views.</p>
-          <dl class="figures">
-            <div><dt>Unique people</dt><dd>32</dd></div>
-            <div><dt>Total visits</dt><dd>48</dd></div>
-            <div><dt>Repeat attendees</dt><dd>12</dd></div>
-            <div><dt>Guide views</dt><dd>120</dd></div>
-          </dl>
-          <p class="note">We counted each person once across the four sessions. Twelve attended more than once. Guide views include repeat visits and may overlap with attendees.</p>
         </section>
 
         <section id="pictures" class="chapter">
-          <h3>Pictures &amp; evidence</h3>
+          <h3>Pictures</h3>
           <p class="prompt">Choose an artifact for each claim. Include a date, a caption, descriptive alt text and publication permission. Remove identifying details.</p>
-          <div class="gallery" role="group" aria-label="Evidence placeholders">
+          <div class="gallery" role="group" aria-label="Illustrative pictures">
             <div class="gallery-controls" hidden>
               <span class="label" aria-hidden="true"></span>
-              <button type="button" aria-label="Previous example">
+              <div class="selectors" role="group" aria-label="Select a picture"></div>
+              <button type="button" aria-label="Previous picture">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>
               </button>
-              <button type="button" aria-label="Next example">
+              <button type="button" aria-label="Next picture">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
               </button>
             </div>
@@ -273,10 +159,181 @@
               </figure>
             </div>
           </div>
+          <p class="archives"><span>[Photo album]</span> <span>[Video reel]</span> <span>[Media archive]</span></p>
         </section>
 
+        <footer class="folio">
+          <a href="#contents">↑ Contents</a>
+          <a href="#page-1">Page 01 ↓</a>
+        </footer>
+      </article>
+
+      <article class="book-page" id="page-1" aria-labelledby="progress-title">
+        <header class="folio">
+          <h2 id="progress-title">Progress &amp; Outcomes</h2>
+          <span>Page 01 of 02</span>
+        </header>
+
+        <section id="milestones" class="chapter">
+          <h3><span>01</span> Milestones &amp; Activities</h3>
+          <p class="prompt">For each commitment, identify the host, date, status, work completed and reason for any delay.</p>
+          <div class="columns milestones">
+            <div>
+              <span class="tag">Direct</span>
+              <span class="label">[Date] · Complete</span>
+              <h4>Run four workshops</h4>
+              <p>Participants took turns leading an exercise. After the first session, we cut the opening talk to allow more practice.</p>
+            </div>
+            <div>
+              <span class="tag">Direct</span>
+              <span class="label">[Date] · In review</span>
+              <h4>Publish the guides</h4>
+              <p>We released two guides. Readers flagged unclear instructions in the third, so we scheduled another test.</p>
+            </div>
+            <div>
+              <span class="tag indirect">Indirect · Partner-hosted</span>
+              <span class="label">[Date] · Complete</span>
+              <h4>Share the exercise</h4>
+              <p>[Partner] used our first guide at two meetups. The partner organized both events and supplied the attendance counts.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="outputs" class="chapter">
+          <h3><span>02</span> Output Metrics</h3>
+          <p class="prompt">Match each output to a grant objective. Use the same unit and reporting window for target and actual.</p>
+          <table class="metrics">
+            <caption>Direct outputs for [Reporting period] · Partner-hosted events and visits are excluded.</caption>
+            <thead>
+              <tr><th scope="col">Objective / output</th><th scope="col">Target</th><th scope="col">Actual</th><th scope="col">Evidence</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Training <span>Workshops held</span></th><td>4</td><td>4</td><td><a href="#doc-a">A · Session log</a></td></tr>
+              <tr><th scope="row">Access <span>Unique participants</span></th><td>40</td><td>32</td><td><a href="#doc-a">A · Attendance tally</a></td></tr>
+              <tr><th scope="row">Resources <span>Guides published</span></th><td>3</td><td>2</td><td><a href="#doc-b">B · Release log</a></td></tr>
+              <tr><th scope="row">Follow-up <span>Survey replies</span></th><td>20</td><td>18</td><td><a href="#doc-c">C · Survey summary</a></td></tr>
+            </tbody>
+          </table>
+          <p class="note">Explain material gaps. In this example, daytime sessions had open seats and the last guide needed another review.</p>
+        </section>
+
+        <section id="outcomes" class="chapter">
+          <h3><span>03</span> Outcomes &amp; Voices</h3>
+          <p class="prompt">What changed for participants? Describe how you know, who responded and whose experience may be missing.</p>
+          <p>One month later, 12 of the 18 people who replied said they had led an exercise independently. We don’t know whether the 14 people who didn’t reply tried it. A follow-up call could help explain what got in the way.</p>
+          <div class="columns voices">
+            <blockquote>
+              <p>“[What can you do now that you couldn’t do before?]”</p>
+              <footer>[Participant role · approved attribution]</footer>
+            </blockquote>
+            <blockquote>
+              <p>“[What made it harder to put the training into practice?]”</p>
+              <footer>[Participant role · approved attribution]</footer>
+            </blockquote>
+          </div>
+          <p class="note">Replace the questions with exact quotes only when you have permission to publish them.</p>
+          <details class="partner-impact">
+            <summary>Indirect impact · Partner-hosted events</summary>
+            <p>[Partner] reported 16 visits across two meetups. Visitors may also have attended our workshops. Keep these visits separate from direct totals. [Partner tally and date]</p>
+          </details>
+        </section>
+
+        <footer class="folio">
+          <a href="#summary">↑ Summary &amp; Pictures</a>
+          <a href="#page-2">Page 02 ↓</a>
+        </footer>
+      </article>
+
+      <article class="book-page" id="page-2" aria-labelledby="stewardship-title">
+        <header class="folio">
+          <h2 id="stewardship-title">Stewardship &amp; Plans</h2>
+          <span>Page 02 of 02</span>
+        </header>
+
+        <section id="challenges" class="chapter">
+          <h3><span>04</span> Challenges Overcome</h3>
+          <table class="challenges">
+            <thead>
+              <tr><th scope="col">Obstacle</th><th scope="col">Response</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Daytime sessions had empty seats.</th><td>We moved the final workshop to the evening and filled every seat.</td></tr>
+              <tr><th scope="row">A facilitator had little time to review the third guide.</th><td>We reserved a review day and recruited five readers for the next test.</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="plan" class="chapter">
+          <h3><span>05</span> Main Insights &amp; Next-Period Plan</h3>
+          <p><strong>Evening sessions filled first.</strong> We’ll compare start times while keeping session length the same.</p>
+          <ol class="next-steps">
+            <li><span>[Owner] · [Due date]</span>Compare first-time attendance at one evening and one daytime session.</li>
+            <li><span>[Owner] · [Due date]</span>Test the guide with five readers. Publish when all five can run the exercise unaided.</li>
+          </ol>
+          <p class="note"><strong>Support requested</strong> — [Decision, person responsible and date needed] · [Follow-up notes] · [Survey reference]</p>
+        </section>
+
+        <details id="community" class="chapter drawer">
+          <summary>
+            <h3>
+              <span class="drawer-title"><span>06</span> Community &amp; Additional KPIs</span>
+              <span class="totals">
+                <span><b>32</b> Unique people</span>
+                <span><b>48</b> Total visits</span>
+                <span><b>12</b> Repeat attendees</span>
+                <span><b>120</b> Guide views</span>
+              </span>
+            </h3>
+          </summary>
+          <div class="drawer-body">
+            <p>We counted each person once across four direct workshops. Twelve came back, accounting for 16 extra visits. Guide views include repeat visits and may overlap with attendees.</p>
+            <p class="note">[Additional KPI, source and gap in reach] · <a href="#doc-a">A · Attendance tally</a> · <a href="#doc-b">B · Release log</a></p>
+          </div>
+        </details>
+
+        <details id="budget" class="chapter drawer">
+          <summary>
+            <h3>
+              <span class="drawer-title">Grant Financials &amp; Allocation Summary</span>
+              <span class="totals">
+                <span><b>$24,000</b> Awarded</span>
+                <span><b>$13,200</b> Spent · 55%</span>
+                <span><b>$10,800</b> Remaining · 45%</span>
+              </span>
+            </h3>
+          </summary>
+          <div class="drawer-body">
+            <p class="label">Category caps · Share of award</p>
+            <div class="allocation" aria-hidden="true">
+              <span style="flex: 50"></span><span style="flex: 25"></span><span style="flex: 15"></span><span style="flex: 10"></span>
+            </div>
+            <ul class="caps" role="list">
+              <li>Facilitation 50%</li>
+              <li>Space 25%</li>
+              <li>Materials 15%</li>
+              <li>Access support 10%</li>
+            </ul>
+            <table class="ledger">
+              <caption>Illustrative budget vs. actual spending through [Report date] (USD)</caption>
+              <thead>
+                <tr><th scope="col">Category</th><th scope="col">Eligible Activities</th><th scope="col">Cap</th><th scope="col">Budget</th><th scope="col">Actual</th><th scope="col">Remaining</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Facilitation</th><td data-label="Eligible activities">Teaching and prep</td><td data-label="Cap">50%</td><td data-label="Budget">$12,000</td><td data-label="Actual">$7,200</td><td data-label="Remaining">$4,800</td></tr>
+                <tr><th scope="row">Space</th><td data-label="Eligible activities">Room rental</td><td data-label="Cap">25%</td><td data-label="Budget">$6,000</td><td data-label="Actual">$3,600</td><td data-label="Remaining">$2,400</td></tr>
+                <tr><th scope="row">Materials</th><td data-label="Eligible activities">Guide printing</td><td data-label="Cap">15%</td><td data-label="Budget">$3,600</td><td data-label="Actual">$1,800</td><td data-label="Remaining">$1,800</td></tr>
+                <tr><th scope="row">Access support</th><td data-label="Eligible activities">Captioning</td><td data-label="Cap">10%</td><td data-label="Budget">$2,400</td><td data-label="Actual">$600</td><td data-label="Remaining">$1,800</td></tr>
+              </tbody>
+              <tfoot>
+                <tr><th scope="row" colspan="2">Total</th><td data-label="Cap">100%</td><td data-label="Budget">$24,000</td><td data-label="Actual">$13,200</td><td data-label="Remaining">$10,800</td></tr>
+              </tfoot>
+            </table>
+            <p class="note"><strong>Timing &amp; capacity</strong> — We reserved a review day before ordering prints. Record commitments, payment dates and required approvals in <a href="#doc-d">D · Budget reconciliation</a>.</p>
+          </div>
+        </details>
+
         <section id="documentation" class="chapter">
-          <h3>Supporting documentation</h3>
+          <h3>Supporting Documentation / Colophon</h3>
           <p class="prompt">Add a verified file reference or a working link for each item. Check access and remove private information before sharing.</p>
           <dl class="documents">
             <div id="doc-a"><dt>A · Session log &amp; attendance tally</dt><dd>[Dated session counts and counting method]</dd></div>
@@ -284,6 +341,7 @@
             <div id="doc-c"><dt>C · Survey summary</dt><dd>[Questions, response totals and consent notes]</dd></div>
             <div id="doc-d"><dt>D · Budget reconciliation</dt><dd>[Approved budget and dated spending summary]</dd></div>
           </dl>
+          <p class="note colophon">Prepared by [Author / role] · [Grantee organization] · [Report date] · [Grant reference]</p>
         </section>
 
         <footer class="folio">
