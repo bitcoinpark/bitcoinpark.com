@@ -3,345 +3,325 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Grant Progress Report</title>
-  <meta name="description" content="An editable grant reporting template prepared for XXI Labs. All activities, results and figures are illustrative.">
+  <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#131110">
+  <title>Grant Progress Report — XXI Labs</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <style id="gate-styles">
+    @font-face { font-family: Newsreader; src: url("fonts/Newsreader-400-700.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+    @font-face { font-family: Inter; src: url("fonts/Inter-400-700.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+    @font-face { font-family: "IBM Plex Mono"; src: url("fonts/IBMPlexMono-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #131110;
+      color: #f5f2ec;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .gate-stage {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 20px;
+      background-image: radial-gradient(circle at 50% 0%, rgba(224, 90, 30, 0.14), transparent 56%);
+    }
+    .gate-card {
+      width: 100%;
+      max-width: 440px;
+      background: #1b1816;
+      border: 1px solid rgba(245, 242, 236, 0.14);
+      border-radius: 6px;
+      padding: 40px 34px 34px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.5);
+      text-align: center;
+    }
+    .gate-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.32em;
+      font: 400 2rem/1 Newsreader, Georgia, "Times New Roman", serif;
+      letter-spacing: -0.055em;
+      color: #f5f2ec;
+      margin: 0 0 22px;
+    }
+    .gate-lockup span {
+      font: 500 0.81rem/1 Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: 0.19em;
+    }
+    .gate-kicker {
+      font: 400 0.71rem/1.4 "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: #e05a1e;
+      margin: 0 0 10px;
+    }
+    .gate-title {
+      font: 400 2.15rem/1.1 Newsreader, Georgia, "Times New Roman", serif;
+      letter-spacing: -0.035em;
+      margin: 0 0 12px;
+      color: #f5f2ec;
+    }
+    .gate-sub {
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: #a8a49b;
+      margin: 0 0 26px;
+    }
+    .gate-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-align: left;
+    }
+    .gate-label {
+      font: 400 0.71rem/1.4 "IBM Plex Mono", ui-monospace, monospace;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #a8a49b;
+    }
+    .gate-input {
+      width: 100%;
+      padding: 13px 14px;
+      border-radius: 4px;
+      border: 1px solid rgba(245, 242, 236, 0.18);
+      background: #110f0e;
+      color: #f5f2ec;
+      font: 400 0.95rem/1.4 "IBM Plex Mono", ui-monospace, monospace;
+      outline: none;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .gate-input:focus {
+      border-color: #e05a1e;
+      box-shadow: 0 0 0 3px rgba(224, 90, 30, 0.18);
+    }
+    .gate-btn {
+      margin-top: 4px;
+      width: 100%;
+      padding: 13px 18px;
+      border: none;
+      border-radius: 4px;
+      background: #f5f2ec;
+      color: #131110;
+      font: 600 0.875rem/1.25 Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+      cursor: pointer;
+      transition: background-color 0.16s ease, transform 0.12s ease;
+    }
+    .gate-btn:hover { background: #ffdbbf; }
+    .gate-btn:active { transform: translateY(1px); }
+    .gate-btn:disabled { opacity: 0.6; cursor: wait; }
+    .gate-error {
+      min-height: 20px;
+      margin: 4px 0 0;
+      font-size: 0.84rem;
+      color: #f87171;
+      text-align: center;
+    }
+    .gate-foot {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(245, 242, 236, 0.1);
+      font: 400 0.68rem/1.4 "IBM Plex Mono", ui-monospace, monospace;
+      letter-spacing: 0.06em;
+      color: #8b867d;
+    }
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#summary">Skip to Summary &amp; Pictures</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="lockup" href="#cover" aria-label="XXI Labs, back to cover">XXI <span>LABS</span></a>
-      <p class="notice">Template <span>•</span> Illustrative content</p>
-      <nav class="quick-jumps" aria-label="Report pages">
-        <a href="#cover">Cover</a>
-        <a href="#summary">Summary &amp; Pictures</a>
-        <a href="#page-1">Page 01</a>
-        <a href="#page-2">Page 02</a>
-      </nav>
-      <button class="action print" type="button" hidden>
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/>
-        </svg>
-        <span>Print<span class="action-extra"> / Save PDF</span></span>
-      </button>
-      <a class="action download" href="report-template.md" download="report-template.md">
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
-        </svg>
-        <span>Download<span class="action-extra"> template</span></span>
-      </a>
+  <div class="gate-stage" id="gate-root">
+    <div class="gate-card">
+      <div class="gate-lockup" aria-label="XXI Labs">XXI <span>LABS</span></div>
+      <p class="gate-kicker">Prepared for XXI Labs · Private Template</p>
+      <h1 class="gate-title">Grant Progress Report</h1>
+      <p class="gate-sub">Enter the access password to view this template and download the Markdown edition.</p>
+      <form class="gate-form" id="gate-form" autocomplete="off">
+        <label class="gate-label" for="gate-pw">Access Password</label>
+        <input
+          type="password"
+          id="gate-pw"
+          class="gate-input"
+          placeholder="Enter password"
+          required
+          autofocus
+          autocomplete="current-password"
+        >
+        <button type="submit" class="gate-btn" id="gate-submit">Unlock Template →</button>
+        <p class="gate-error" id="gate-error" role="alert" aria-live="polite"></p>
+      </form>
+      <div class="gate-foot">AES-256-GCM Encrypted · Private Grant Template</div>
     </div>
-    <div class="reading-progress" aria-hidden="true"></div>
-  </header>
+  </div>
 
-  <main>
-    <section class="cover-stage" id="cover" aria-labelledby="report-title">
-      <p class="notice">Template <span>•</span> Illustrative content</p>
-      <div class="cover-layout">
-        <div class="book-stage">
-          <div class="hardcover">
-            <div class="binding">
-              <img class="engraving" src="ridge.png" width="1800" height="1080" alt="">
-              <h1 id="report-title"><a href="#summary">Grant <br>Progress <br><em>Report</em></a></h1>
-              <dl class="imprint">
-                <dt>Prepared for</dt>
-                <dd>XXI Labs</dd>
-              </dl>
-            </div>
-          </div>
-        </div>
+  <script>
+  (function () {
+    const PBKDF2_ITERS = 200000;
+    const SESSION_KEY = "xxi_progress_template_key";
+    const form = document.getElementById('gate-form');
+    const pwInput = document.getElementById('gate-pw');
+    const submitBtn = document.getElementById('gate-submit');
+    const errEl = document.getElementById('gate-error');
 
-        <nav class="contents" id="contents" aria-labelledby="contents-heading">
-          <h2 id="contents-heading">Contents</h2>
-          <ol role="list">
-            <li><a href="#summary">Summary &amp; Pictures</a></li>
-            <li><a href="#milestones"><span>01</span> Milestones &amp; Activities</a></li>
-            <li><a href="#outputs"><span>02</span> Core Results</a></li>
-            <li><a href="#modules">Optional Modules</a></li>
-            <li><a href="#challenges"><span>03</span> Challenges &amp; Responses</a></li>
-            <li><a href="#lessons"><span>04</span> Lessons</a></li>
-            <li><a href="#plan"><span>05</span> Next Actions</a></li>
-            <li><a href="#budget"><span>06</span> Grant Financials</a></li>
-            <li><a href="#checklist"><span>07</span> Closing Checklist</a></li>
-          </ol>
-          <a class="action open-book" href="#summary">Open report
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
-          </a>
-        </nav>
+    let payloadBufCache = null;
 
-        <dl class="metadata">
-          <div><dt>Organization</dt><dd>[Grantee organization]</dd></div>
-          <div><dt>Reporting period</dt><dd>Apr–Jun 2026</dd></div>
-          <div><dt>Grant reference</dt><dd>[Grant reference]</dd></div>
-          <div><dt>Report date</dt><dd>10 Jul 2026</dd></div>
-        </dl>
-      </div>
-    </section>
+    async function getPayloadBuf() {
+      if (payloadBufCache) return payloadBufCache;
+      const res = await fetch('./payload.enc?t=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) throw new Error('Unable to load encrypted template.');
+      payloadBufCache = new Uint8Array(await res.arrayBuffer());
+      return payloadBufCache;
+    }
 
-    <div class="reading-desk">
-      <article class="book-page" id="summary" aria-labelledby="summary-title">
-        <header class="folio">
-          <h2 id="summary-title">Summary &amp; Pictures</h2>
-          <span>Opening folio</span>
-        </header>
+    function bytesToHex(bytes) {
+      return Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
+    }
 
-        <dl class="scope">
-          <div>
-            <dt class="label">Grant Focus</dt>
-            <dd>Help first-time facilitators lead workshops on their own.</dd>
-          </div>
-          <div>
-            <dt class="label">Required core</dt>
-            <dd>Complete the summary and numbered sections. Replace all fictional examples and bracketed fields with approved material.</dd>
-          </div>
-        </dl>
+    async function deriveKey(password, salt) {
+      const baseKey = await crypto.subtle.importKey(
+        'raw',
+        new TextEncoder().encode(password),
+        'PBKDF2',
+        false,
+        ['deriveKey']
+      );
+      return crypto.subtle.deriveKey(
+        { name: 'PBKDF2', salt, iterations: PBKDF2_ITERS, hash: 'SHA-256' },
+        baseKey,
+        { name: 'AES-GCM', length: 256 },
+        true,
+        ['decrypt']
+      );
+    }
 
-        <section id="executive-summary" class="chapter">
-          <h3>Executive Summary</h3>
-          <p class="prompt">Give the main result and the biggest gap in one or two sentences.</p>
-          <p class="lead">New facilitators report leading exercises on their own. Empty daytime seats left us short of our enrollment goal.</p>
-        </section>
+    async function importStoredKey(b64) {
+      const raw = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+      return crypto.subtle.importKey('raw', raw, { name: 'AES-GCM' }, false, ['decrypt']);
+    }
 
-        <section id="pictures" class="chapter">
-          <h3>Pictures</h3>
-          <p class="prompt">Optional · Choose a photo, excerpt or chart. Include a date, caption, alt text and permission to share. Remove identifying details.</p>
-          <div class="gallery" role="group" aria-label="Illustrative pictures">
-            <div class="gallery-controls" hidden>
-              <span class="label" aria-hidden="true"></span>
-              <div class="selectors" role="group" aria-label="Select a picture"></div>
-              <button type="button" aria-label="Previous picture">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg>
-              </button>
-              <button type="button" aria-label="Next picture">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
-              </button>
-            </div>
-            <div aria-live="polite" aria-atomic="true">
-              <figure>
-                <div class="plate" aria-hidden="true">
-                  <svg viewBox="0 0 100 72"><rect x="3" y="3" width="94" height="66"/><circle cx="68" cy="23" r="8"/><path d="M3 57 34 26 77 69M60 52 73 39 97 63"/></svg>
-                </div>
-                <figcaption>
-                  <span class="label">A · [Workshop photo]</span>
-                  <h4>Practice session</h4>
-                  <p>[Date] · Show how participants used the exercise. Choose a view of the materials if people prefer to stay off camera.</p>
-                </figcaption>
-              </figure>
-              <figure>
-                <div class="plate" aria-hidden="true">
-                  <svg viewBox="0 0 100 72"><path d="M50 14Q28 4 4 9v51q24-5 46 5 22-10 46-5V9Q72 4 50 14v51M13 21l26 2m-26 7 26 2m-26 7 26 2m22 1 25-3m-25 12 25-3"/><circle cx="74" cy="25" r="8"/></svg>
-                </div>
-                <figcaption>
-                  <span class="label">B · [Guide excerpt]</span>
-                  <h4>Published resource</h4>
-                  <p>[Date] · Show a page from a released guide. Note the version and explain how feedback changed the instructions.</p>
-                </figcaption>
-              </figure>
-              <figure>
-                <div class="plate" aria-hidden="true">
-                  <svg viewBox="0 0 100 72"><path d="M5 6v59h90M16 64V42h16v22M41 64V13h16v51M66 64V28h16v36"/></svg>
-                </div>
-                <figcaption>
-                  <span class="label">C · [Results chart]</span>
-                  <h4>Follow-up findings</h4>
-                  <p>[Date] · Show aggregate responses. Include the survey question, the number who replied and the main limitation.</p>
-                </figcaption>
-              </figure>
-            </div>
-          </div>
-          <p class="archives"><span>[Photo album]</span> <span>[Video reel]</span> <span>[Media archive]</span></p>
-        </section>
+    async function decryptAndMount(aesKey) {
+      const buf = await getPayloadBuf();
+      const saltHex = bytesToHex(buf.slice(0, 16));
+      const iv = buf.slice(16, 28);
+      const data = buf.slice(28);
+      const plainBuf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, aesKey, data);
+      const bundle = JSON.parse(new TextDecoder().decode(plainBuf));
 
-        <footer class="folio">
-          <a href="#contents">↑ Contents</a>
-          <a href="#page-1">Page 01 ↓</a>
-        </footer>
-      </article>
+      // Decrypt binary assets (e.g. ridge.png) into Blob URLs before mounting the DOM
+      const assets = Array.isArray(bundle.assets) ? bundle.assets : [];
+      const assetUrls = {};
+      await Promise.all(
+        assets.map(async (asset) => {
+          const res = await fetch('./' + encodeURIComponent(asset.file) + '.enc?v=' + saltHex, { cache: 'no-cache' });
+          if (!res.ok) throw new Error('Unable to load encrypted asset: ' + asset.file);
+          const enc = new Uint8Array(await res.arrayBuffer());
+          const assetIv = enc.slice(0, 12);
+          const assetPlain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: assetIv }, aesKey, enc.slice(12));
+          assetUrls[asset.file] = URL.createObjectURL(new Blob([assetPlain], { type: asset.mime || 'application/octet-stream' }));
+        })
+      );
 
-      <article class="book-page" id="page-1" aria-labelledby="progress-title">
-        <header class="folio">
-          <h2 id="progress-title">Progress &amp; Outcomes</h2>
-          <span>Page 01 of 02</span>
-        </header>
+      // Build decrypted Markdown download Blob URL
+      const mdBlobUrl = typeof bundle.markdown === 'string'
+        ? URL.createObjectURL(new Blob([bundle.markdown], { type: 'text/markdown;charset=utf-8' }))
+        : null;
 
-        <section id="milestones" class="chapter">
-          <h3><span>01</span> Milestones &amp; Activities</h3>
-          <p class="prompt">Describe what you delivered, what slipped and why. Separate your work from partner activity.</p>
-          <div class="milestones">
-            <div>
-              <span class="tag">Direct</span>
-              <span class="label">May 2026 · Complete</span>
-              <h4>Run workshops</h4>
-              <p>We shortened the introduction so each facilitator could practice leading an exercise.</p>
-            </div>
-            <div>
-              <span class="tag">Direct</span>
-              <span class="label">Jun 2026 · In review</span>
-              <h4>Publish guides</h4>
-              <p>We delayed the final guide after readers found the setup instructions unclear.</p>
-            </div>
-            <div>
-              <span class="tag indirect">Indirect · Partner-hosted</span>
-              <span class="label">Jun 2026 · Complete</span>
-              <h4>Share the exercise</h4>
-              <p>[Partner] logged 16 visits at two meetups. Our groups may overlap. [Dated tally]</p>
-            </div>
-          </div>
-        </section>
+      // Persist session key + salt for tab reloads
+      try {
+        const exported = await crypto.subtle.exportKey('raw', aesKey);
+        const b64 = btoa(String.fromCharCode(...new Uint8Array(exported)));
+        sessionStorage.setItem(SESSION_KEY, JSON.stringify({ saltHex, b64 }));
+      } catch (_) {}
 
-        <section id="outputs" class="chapter">
-          <h3><span>02</span> Core Results</h3>
-          <p class="prompt">Use your grant measures. Include a baseline where relevant, a dated target, a source and any limitations.</p>
-          <table class="metrics">
-            <caption>Direct work only · Baseline Jan–Mar 2026 · Target and actual Apr–Jun 2026</caption>
-            <thead>
-              <tr><th scope="col">Measure</th><th scope="col">Baseline</th><th scope="col">Target</th><th scope="col">Actual</th><th scope="col">Evidence</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">Workshops held</th><td data-label="Baseline">3</td><td data-label="Target">4</td><td data-label="Actual">4</td><td><a href="#doc-a">A · Session log</a></td></tr>
-              <tr><th scope="row">Unique participants</th><td data-label="Baseline">26</td><td data-label="Target">40</td><td data-label="Actual">32</td><td><a href="#doc-a">A · Attendance tally</a></td></tr>
-              <tr><th scope="row">Guides published</th><td data-label="Baseline">1</td><td data-label="Target">3</td><td data-label="Actual">2</td><td><a href="#doc-b">B · Release log</a></td></tr>
-              <tr><th scope="row">People who reported leading an exercise unaided within 30 days</th><td data-label="Baseline">8</td><td data-label="Target">15</td><td data-label="Actual">12</td><td><a href="#doc-c">C · Survey summary</a></td></tr>
-            </tbody>
-          </table>
-          <p class="note"><strong>Response limits</strong> — 18 people replied. We can’t verify their reports or infer outcomes for the 14 who didn’t reply.</p>
-          <p class="prompt"><strong>Evidence</strong> — Link each source, check access and remove private information.</p>
-          <dl class="documents">
-            <div id="doc-a"><dt>A · Session log &amp; attendance tally</dt><dd>[Dated counts, method and area breakdown]</dd></div>
-            <div id="doc-b"><dt>B · Release log</dt><dd>[Published guides, versions and dates]</dd></div>
-            <div id="doc-c"><dt>C · Survey summary</dt><dd>[Questions, responses and consent notes]</dd></div>
-            <div id="doc-d"><dt>D · Budget reconciliation</dt><dd>[Budget, receipts, payments and unpaid obligations]</dd></div>
-          </dl>
-        </section>
+      // Prepare DOM offscreen so encrypted asset URLs are wired before insertion (zero 404s)
+      const tpl = document.createElement('template');
+      tpl.innerHTML = bundle.bodyHtml;
+      tpl.content.querySelectorAll('img[data-enc-asset]').forEach((img) => {
+        const file = img.getAttribute('data-enc-asset');
+        if (assetUrls[file]) {
+          img.setAttribute('src', assetUrls[file]);
+        }
+        img.removeAttribute('data-enc-asset');
+      });
+      if (mdBlobUrl) {
+        tpl.content.querySelectorAll('a[href="report-template.md"], a[href="./report-template.md"]').forEach((link) => {
+          link.setAttribute('href', mdBlobUrl);
+          if (!link.hasAttribute('download')) link.setAttribute('download', 'report-template.md');
+        });
+      }
 
-        <section id="modules" class="chapter">
-          <h3>Optional Modules</h3>
-          <p class="prompt">Use only what fits your grant. Attendance and participant quotes are optional.</p>
-          <div class="modules">
-            <details id="research">
-              <summary>Research</summary>
-              <p>[Question and method] · [Finding and uncertainty] · [Paper or dataset reference]</p>
-            </details>
-            <details id="software">
-              <summary>Software</summary>
-              <p>[Release and version] · [Change in reliability or adoption] · [Test or usage log]</p>
-            </details>
-            <details id="education">
-              <summary>Education</summary>
-              <p>[Skill assessed] · [Change from pre-test to post-test] · [Matched sample and assessment]</p>
-            </details>
-            <details id="community">
-              <summary>Community</summary>
-              <p>Of our attendees, 37.5% returned and 25% lived in rural areas (<a href="#doc-a">A</a>). Quote only with permission.</p>
-            </details>
-          </div>
-        </section>
+      document.title = bundle.title || document.title;
 
-        <footer class="folio">
-          <a href="#summary">↑ Summary &amp; Pictures</a>
-          <a href="#page-2">Page 02 ↓</a>
-        </footer>
-      </article>
+      const gateStyle = document.getElementById('gate-styles');
+      if (gateStyle) gateStyle.remove();
 
-      <article class="book-page" id="page-2" aria-labelledby="stewardship-title">
-        <header class="folio">
-          <h2 id="stewardship-title">Stewardship &amp; Plans</h2>
-          <span>Page 02 of 02</span>
-        </header>
+      const reportStyle = document.createElement('style');
+      reportStyle.id = 'report-styles';
+      reportStyle.textContent = bundle.css;
+      document.head.appendChild(reportStyle);
 
-        <section id="challenges" class="chapter">
-          <h3><span>03</span> Challenges &amp; Responses</h3>
-          <table class="challenges">
-            <thead>
-              <tr><th scope="col">Challenge</th><th scope="col">Response</th><th scope="col">Status</th><th scope="col">Owner</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">Empty daytime seats</th><td>We moved the last session to the evening.</td><td data-label="Status">Monitoring</td><td data-label="Owner">Program lead</td></tr>
-              <tr><th scope="row">Unclear guide setup</th><td>We rewrote the steps. Testing is pending.</td><td data-label="Status">Open</td><td data-label="Owner">Editor</td></tr>
-            </tbody>
-          </table>
-        </section>
+      document.body.replaceChildren(tpl.content);
 
-        <section id="lessons" class="chapter">
-          <h3><span>04</span> Lessons</h3>
-          <p>The evening session filled. We need more comparisons to know whether timing made the difference.</p>
-        </section>
+      const runner = new Function(bundle.js);
+      runner();
 
-        <section id="plan" class="chapter">
-          <h3><span>05</span> Next Actions</h3>
-          <ol class="next-steps">
-            <li><span>Editor · 17 Jul 2026</span>Test the revised setup with five readers before printing.</li>
-            <li><span>Program lead · 31 Aug 2026</span>Compare enrollment in daytime and evening sessions of equal length.</li>
-          </ol>
-          <p class="note"><strong>Support requested, if needed</strong> — [Decision, owner and date needed]</p>
-        </section>
+      if (location.hash) {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target) target.scrollIntoView();
+      } else {
+        window.scrollTo(0, 0);
+      }
+    }
 
-        <section id="budget" class="chapter">
-          <h3><span>06</span> Grant Financials</h3>
-          <p class="prompt">USD · This period covers Apr–Jun 2026. Totals to date cover grant start through 30 Jun 2026.</p>
-          <dl class="totals">
-            <div><dt>Awarded</dt><dd>$24,000</dd></div>
-            <div><dt>Received to date</dt><dd>$18,000</dd></div>
-            <div><dt>Spent this period</dt><dd>$5,400</dd></div>
-            <div><dt>Spent to date</dt><dd>$13,200</dd></div>
-            <div><dt>Committed (unpaid)</dt><dd>$3,000</dd></div>
-            <div><dt>Cash on hand</dt><dd>$4,800</dd></div>
-            <div><dt>Uncommitted cash</dt><dd>$1,800</dd></div>
-            <div><dt>Uncommitted award</dt><dd>$7,800</dd></div>
-          </dl>
-          <p class="note">Cash on hand equals receipts less spending to date. Subtract unpaid obligations for uncommitted cash. The uncommitted award balance includes $6,000 still due.</p>
-          <p class="note"><strong>Budget variance</strong> — We spent $1,200 less than the $14,400 planned to date because we postponed printing the guide.</p>
-          <details class="breakdown">
-            <summary>Budget by category</summary>
-            <p>Planned shares of the award · Include allocation caps only if the grant agreement sets them.</p>
-            <div class="allocation" aria-hidden="true">
-              <span style="flex: 50"></span><span style="flex: 25"></span><span style="flex: 15"></span><span style="flex: 10"></span>
-            </div>
-            <ul class="shares" role="list">
-              <li>Facilitation 50%</li>
-              <li>Space 25%</li>
-              <li>Materials 15%</li>
-              <li>Access support 10%</li>
-            </ul>
-            <table class="ledger">
-              <caption>Spending to date includes this period. See <a href="#doc-d">D · Budget reconciliation</a>.</caption>
-              <thead>
-                <tr><th scope="col">Category</th><th scope="col">Budget</th><th scope="col">Spent this period</th><th scope="col">Spent to date</th><th scope="col">Committed</th><th scope="col">Uncommitted</th></tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">Facilitation</th><td data-label="Budget">$12,000</td><td data-label="Period spend">$3,000</td><td data-label="Total spent">$7,200</td><td data-label="Committed">$1,500</td><td data-label="Uncommitted">$3,300</td></tr>
-                <tr><th scope="row">Space</th><td data-label="Budget">$6,000</td><td data-label="Period spend">$1,500</td><td data-label="Total spent">$3,600</td><td data-label="Committed">$900</td><td data-label="Uncommitted">$1,500</td></tr>
-                <tr><th scope="row">Materials</th><td data-label="Budget">$3,600</td><td data-label="Period spend">$600</td><td data-label="Total spent">$1,800</td><td data-label="Committed">$300</td><td data-label="Uncommitted">$1,500</td></tr>
-                <tr><th scope="row">Access support</th><td data-label="Budget">$2,400</td><td data-label="Period spend">$300</td><td data-label="Total spent">$600</td><td data-label="Committed">$300</td><td data-label="Uncommitted">$1,500</td></tr>
-              </tbody>
-              <tfoot>
-                <tr><th scope="row">Total</th><td data-label="Budget">$24,000</td><td data-label="Period spend">$5,400</td><td data-label="Total spent">$13,200</td><td data-label="Committed">$3,000</td><td data-label="Uncommitted">$7,800</td></tr>
-              </tfoot>
-            </table>
-          </details>
-        </section>
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const pw = pwInput.value.trim();
+      if (!pw) return;
+      errEl.textContent = '';
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Unlocking…';
 
-        <section id="checklist" class="chapter">
-          <h3><span>07</span> Closing Checklist</h3>
-          <ul class="checklist" role="list">
-            <li><label><input type="checkbox"> Reporting contact · [Name, role and email]</label></li>
-            <li><label><input type="checkbox"> Next report due · [Date]</label></li>
-            <li><label><input type="checkbox"> I confirm this report is accurate.</label></li>
-            <li><label><input type="checkbox"> I have permission to share all cited evidence.</label></li>
-          </ul>
-          <p class="note"><strong>Grantee signoff</strong> — [Authorized name, role and date]</p>
-        </section>
+      try {
+        const buf = await getPayloadBuf();
+        const salt = buf.slice(0, 16);
+        const key = await deriveKey(pw, salt);
+        await decryptAndMount(key);
+      } catch (err) {
+        errEl.textContent = 'Incorrect password. Please try again.';
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Unlock Template →';
+        pwInput.focus();
+        pwInput.select();
+      }
+    });
 
-        <footer class="folio">
-          <a href="#cover">↑ Back to cover</a>
-          <a href="report-template.md" download="report-template.md">Download template ↓</a>
-        </footer>
-      </article>
-    </div>
-  </main>
+    (async () => {
+      try {
+        const rawSaved = sessionStorage.getItem(SESSION_KEY);
+        if (!rawSaved) return;
+        const parsed = JSON.parse(rawSaved);
+        if (!parsed || !parsed.b64 || !parsed.saltHex) {
+          sessionStorage.removeItem(SESSION_KEY);
+          return;
+        }
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Opening…';
+        const buf = await getPayloadBuf();
+        if (bytesToHex(buf.slice(0, 16)) !== parsed.saltHex) {
+          sessionStorage.removeItem(SESSION_KEY);
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Unlock Template →';
+          return;
+        }
+        const key = await importStoredKey(parsed.b64);
+        await decryptAndMount(key);
+      } catch (_) {
+        sessionStorage.removeItem(SESSION_KEY);
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Unlock Template →';
+      }
+    })();
+  })();
+  </script>
 </body>
 </html>
