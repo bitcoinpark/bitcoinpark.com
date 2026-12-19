@@ -9,23 +9,21 @@ Template • Illustrative content
 | Field | Report details |
 | --- | --- |
 | Organization | [Grantee organization] |
-| Reporting period | [Reporting period] |
+| Reporting period | Apr–Jun 2026 |
 | Grant reference | [Grant reference] |
-| Report date | [Report date] |
-
-The workshop series, activities, results and financial figures are fictional. Replace every example and bracketed field with approved material. Remove the instructions when you finish.
+| Report date | 10 Jul 2026 |
 
 ### Contents
 
 - Summary & Pictures
 - 01 · Milestones & Activities
-- 02 · Output Metrics
-- 03 · Outcomes & Voices
-- 04 · Challenges Overcome
-- 05 · Main Insights & Next-Period Plan
-- 06 · Community & Additional KPIs
-- Grant Financials & Allocation Summary
-- Supporting Documentation / Colophon
+- 02 · Core Results
+- Optional Modules
+- 03 · Challenges & Responses
+- 04 · Lessons
+- 05 · Next Actions
+- 06 · Grant Financials
+- 07 · Closing Checklist
 
 ## Summary & Pictures
 
@@ -33,21 +31,17 @@ The workshop series, activities, results and financial figures are fictional. Re
 
 > **Grant Focus** — Help first-time facilitators lead workshops on their own.
 >
-> **Reporting Scope** — Count our workshops and guides for [Reporting period]. Report partner-hosted events separately.
+> **Required core** — Complete the summary and numbered sections. Replace all fictional examples and bracketed fields with approved material.
 
 ### Executive Summary
 
-[What changed this period? Summarize the main result and the biggest gap.]
+Give the main result and the biggest gap in one or two sentences.
 
-We held all four workshops and reached 32 people, eight short of our goal. Twelve participants later reported leading an exercise on their own. Two guides are available and a third is in review.
-
-| Workshops | Participants | Guides published | Follow-up replies |
-| ---: | ---: | ---: | ---: |
-| 4 | 32 | 2 | 18 |
+New facilitators report leading exercises on their own. Empty daytime seats left us short of our enrollment goal.
 
 ### Pictures
 
-Choose an artifact for each claim. Include a date, a caption, descriptive alt text and publication permission. Remove identifying details.
+Optional · Choose a photo, excerpt or chart. Include a date, caption, alt text and permission to share. Remove identifying details.
 
 #### A · Practice session
 
@@ -73,110 +67,127 @@ Choose an artifact for each claim. Include a date, a caption, descriptive alt te
 
 ### 01 · Milestones & Activities
 
-For each commitment, identify the host, date, status, work completed and reason for any delay.
+Describe what you delivered, what slipped and why. Separate your work from partner activity.
 
 | Scope | Date | Status | Commitment | Work completed or reason for delay |
 | --- | --- | --- | --- | --- |
-| Direct | [Date] | Complete | Run four workshops | Participants took turns leading an exercise. After the first session, we cut the opening talk to allow more practice. |
-| Direct | [Date] | In review | Publish the guides | We released two guides. Readers flagged unclear instructions in the third, so we scheduled another test. |
-| Indirect · Partner-hosted | [Date] | Complete | Share the exercise | [Partner] used our first guide at two meetups. The partner organized both events and supplied the attendance counts. |
+| Direct | May 2026 | Complete | Run workshops | We shortened the introduction so each facilitator could practice leading an exercise. |
+| Direct | Jun 2026 | In review | Publish guides | We delayed the final guide after readers found the setup instructions unclear. |
+| Indirect · Partner-hosted | Jun 2026 | Complete | Share the exercise | [Partner] logged 16 visits at two meetups. Our groups may overlap. [Dated tally] |
 
-### 02 · Output Metrics
+### 02 · Core Results
 
-Match each output to a grant objective. Use the same unit and reporting window for target and actual.
+Use your grant measures. Include a baseline where relevant, a dated target, a source and any limitations.
 
-Direct outputs for [Reporting period] · Partner-hosted events and visits are excluded.
+Direct work only · Baseline Jan–Mar 2026 · Target and actual Apr–Jun 2026
 
-| Objective / output | Target | Actual | Evidence |
-| --- | ---: | ---: | --- |
-| Training · Workshops held | 4 | 4 | A · Session log |
-| Access · Unique participants | 40 | 32 | A · Attendance tally |
-| Resources · Guides published | 3 | 2 | B · Release log |
-| Follow-up · Survey replies | 20 | 18 | C · Survey summary |
+| Measure | Baseline | Target | Actual | Evidence |
+| --- | ---: | ---: | ---: | --- |
+| Workshops held | 3 | 4 | 4 | A · Session log |
+| Unique participants | 26 | 40 | 32 | A · Attendance tally |
+| Guides published | 1 | 3 | 2 | B · Release log |
+| People who reported leading an exercise unaided within 30 days | 8 | 15 | 12 | C · Survey summary |
 
-[Explain material gaps.] In this example, daytime sessions had open seats and the last guide needed another review.
+**Response limits** — 18 people replied. We can’t verify their reports or infer outcomes for the 14 who didn’t reply.
 
-### 03 · Outcomes & Voices
-
-What changed for participants? Describe how you know, who responded and whose experience may be missing.
-
-One month later, 12 of the 18 people who replied said they had led an exercise independently. We don’t know whether the 14 people who didn’t reply tried it. A follow-up call could help explain what got in the way.
-
-> “[What can you do now that you couldn’t do before?]”
->
-> [Participant role · approved attribution]
-
-> “[What made it harder to put the training into practice?]”
->
-> [Participant role · approved attribution]
-
-Replace the questions with exact quotes only when you have permission to publish them.
-
-#### Indirect impact · Partner-hosted events
-
-[Optional] [Partner] reported 16 visits across two meetups. Visitors may also have attended our workshops. Keep these visits separate from direct totals. [Partner tally and date]
-
-## Page 02 of 02 · Stewardship & Plans
-
-### 04 · Challenges Overcome
-
-| Obstacle | Response |
-| --- | --- |
-| Daytime sessions had empty seats. | We moved the final workshop to the evening and filled every seat. |
-| A facilitator had little time to review the third guide. | We reserved a review day and recruited five readers for the next test. |
-
-### 05 · Main Insights & Next-Period Plan
-
-[State the lesson and what you will change.]
-
-**Evening sessions filled first.** We’ll compare start times while keeping session length the same.
-
-1. [Owner] · [Due date] — Compare first-time attendance at one evening and one daytime session.
-2. [Owner] · [Due date] — Test the guide with five readers. Publish when all five can run the exercise unaided.
-
-**Support requested** — [Decision, person responsible and date needed] · [Follow-up notes] · [Survey reference]
-
-### 06 · Community & Additional KPIs
-
-| Unique people | Total visits | Repeat attendees | Guide views |
-| ---: | ---: | ---: | ---: |
-| 32 | 48 | 12 | 120 |
-
-We counted each person once across four direct workshops. Twelve came back, accounting for 16 extra visits. Guide views include repeat visits and may overlap with attendees.
-
-[Additional KPI, source and gap in reach] · A · Attendance tally · B · Release log
-
-### Grant Financials & Allocation Summary
-
-| Awarded | Spent · 55% | Remaining · 45% |
-| ---: | ---: | ---: |
-| $24,000 | $13,200 | $10,800 |
-
-**Category caps** — Share of award
-
-Facilitation 50% · Space 25% · Materials 15% · Access support 10%
-
-Illustrative budget vs. actual spending through [Report date] (USD)
-
-| Category | Eligible Activities | Cap | Budget | Actual | Remaining |
-| --- | --- | ---: | ---: | ---: | ---: |
-| Facilitation | Teaching and prep | 50% | $12,000 | $7,200 | $4,800 |
-| Space | Room rental | 25% | $6,000 | $3,600 | $2,400 |
-| Materials | Guide printing | 15% | $3,600 | $1,800 | $1,800 |
-| Access support | Captioning | 10% | $2,400 | $600 | $1,800 |
-| **Total** | | **100%** | **$24,000** | **$13,200** | **$10,800** |
-
-**Timing & capacity** — We reserved a review day before ordering prints. Record commitments, payment dates and required approvals in D · Budget reconciliation.
-
-### Supporting Documentation / Colophon
-
-Add a verified file reference or a working link for each item. Check access and remove private information before sharing.
+**Evidence** — Link each source, check access and remove private information.
 
 | Reference | Contents | File or link |
 | --- | --- | --- |
-| A · Session log & attendance tally | Dated session counts and counting method | [Reference] |
-| B · Release log | Published guides, versions, dates and view counts | [Reference] |
-| C · Survey summary | Questions, response totals and consent notes | [Reference] |
-| D · Budget reconciliation | Approved budget and dated spending summary | [Reference] |
+| A · Session log & attendance tally | [Dated counts, method and area breakdown] | [Reference] |
+| B · Release log | [Published guides, versions and dates] | [Reference] |
+| C · Survey summary | [Questions, responses and consent notes] | [Reference] |
+| D · Budget reconciliation | [Budget, receipts, payments and unpaid obligations] | [Reference] |
 
-Prepared by [Author / role] · [Grantee organization] · [Report date] · [Grant reference]
+### Optional Modules
+
+Use only what fits your grant. Attendance and participant quotes are optional.
+
+<details>
+<summary>Research</summary>
+
+[Question and method] · [Finding and uncertainty] · [Paper or dataset reference]
+
+</details>
+
+<details>
+<summary>Software</summary>
+
+[Release and version] · [Change in reliability or adoption] · [Test or usage log]
+
+</details>
+
+<details>
+<summary>Education</summary>
+
+[Skill assessed] · [Change from pre-test to post-test] · [Matched sample and assessment]
+
+</details>
+
+<details>
+<summary>Community</summary>
+
+Of our attendees, 37.5% returned and 25% lived in rural areas (A). Quote only with permission.
+
+</details>
+
+## Page 02 of 02 · Stewardship & Plans
+
+### 03 · Challenges & Responses
+
+| Challenge | Response | Status | Owner |
+| --- | --- | --- | --- |
+| Empty daytime seats | We moved the last session to the evening. | Monitoring | Program lead |
+| Unclear guide setup | We rewrote the steps. Testing is pending. | Open | Editor |
+
+### 04 · Lessons
+
+The evening session filled. We need more comparisons to know whether timing made the difference.
+
+### 05 · Next Actions
+
+1. Editor · 17 Jul 2026 — Test the revised setup with five readers before printing.
+2. Program lead · 31 Aug 2026 — Compare enrollment in daytime and evening sessions of equal length.
+
+**Support requested, if needed** — [Decision, owner and date needed]
+
+### 06 · Grant Financials
+
+USD · This period covers Apr–Jun 2026. Totals to date cover grant start through 30 Jun 2026.
+
+| Awarded | Received to date | Spent this period | Spent to date |
+| ---: | ---: | ---: | ---: |
+| $24,000 | $18,000 | $5,400 | $13,200 |
+
+| Committed (unpaid) | Cash on hand | Uncommitted cash | Uncommitted award |
+| ---: | ---: | ---: | ---: |
+| $3,000 | $4,800 | $1,800 | $7,800 |
+
+Cash on hand equals receipts less spending to date. Subtract unpaid obligations for uncommitted cash. The uncommitted award balance includes $6,000 still due.
+
+**Budget variance** — We spent $1,200 less than the $14,400 planned to date because we postponed printing the guide.
+
+#### Budget by category
+
+Planned shares of the award · Include allocation caps only if the grant agreement sets them.
+
+Facilitation 50% · Space 25% · Materials 15% · Access support 10%
+
+Spending to date includes this period. See D · Budget reconciliation.
+
+| Category | Budget | Spent this period | Spent to date | Committed | Uncommitted |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Facilitation | $12,000 | $3,000 | $7,200 | $1,500 | $3,300 |
+| Space | $6,000 | $1,500 | $3,600 | $900 | $1,500 |
+| Materials | $3,600 | $600 | $1,800 | $300 | $1,500 |
+| Access support | $2,400 | $300 | $600 | $300 | $1,500 |
+| **Total** | **$24,000** | **$5,400** | **$13,200** | **$3,000** | **$7,800** |
+
+### 07 · Closing Checklist
+
+- [ ] Reporting contact · [Name, role and email]
+- [ ] Next report due · [Date]
+- [ ] I confirm this report is accurate.
+- [ ] I have permission to share all cited evidence.
+
+**Grantee signoff** — [Authorized name, role and date]
