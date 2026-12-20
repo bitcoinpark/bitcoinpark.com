@@ -28,44 +28,52 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
 
 /* Every section stays in the document flow, with one page scrollbar. */
 .page { width: min(100% - 96px, 1040px); margin-inline: auto; }
-.forum-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px; padding-block: 32px; border-bottom: 1px solid var(--line); }
-.forum-identity { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0; }
-.forum-brand { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; color: var(--accent); font: 400 40px/1 var(--font); letter-spacing: -1px; text-decoration: none; white-space: nowrap; }
-.forum-mark { display: block; flex: none; width: 46px; height: 46px; background: currentColor; -webkit-mask: url('/forum/assets/bitcoin-park-brandmark-white.png') center / contain no-repeat; mask: url('/forum/assets/bitcoin-park-brandmark-white.png') center / contain no-repeat; }
-.park-brand { display: inline-flex; align-items: center; gap: 8px; margin-left: 60px; text-decoration: none; white-space: nowrap; }
+.forum-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px; padding-block: 16px; border-bottom: 1px solid var(--line); }
+.forum-identity { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
+.forum-brand { display: inline-flex; align-items: center; gap: 12px; min-height: 40px; color: var(--accent); font: 400 36px/1 var(--font); letter-spacing: -1px; text-decoration: none; white-space: nowrap; }
+.forum-mark { display: block; flex: none; width: 40px; height: 40px; background: currentColor; -webkit-mask: url('/forum/assets/bitcoin-park-brandmark-white.png') center / contain no-repeat; mask: url('/forum/assets/bitcoin-park-brandmark-white.png') center / contain no-repeat; }
+.park-brand { display: inline-flex; align-items: center; gap: 8px; margin-left: 52px; text-decoration: none; white-space: nowrap; }
 .park-brand span { font-size: 11px; letter-spacing: .06em; color: var(--muted); }
-.park-brand img { display: block; width: 104px; height: auto; }
-.header-application { white-space: nowrap; }
+.park-brand img { display: block; width: 98px; height: auto; }
+.header-application { min-height: 48px; padding: 11px 20px; gap: 20px; font-size: 20px; white-space: nowrap; }
 
-/* The shallow panorama fits the page width naturally, keeping every rooftop visible. */
-.forum-hero { width: 100%; margin: 32px auto 0; }
-.forum-hero img { display: block; width: 100%; height: auto; }
-.idea { padding-block: 32px 40px; }
+/* The shallow panorama fits naturally while keeping above-the-fold copy in view. */
+.forum-hero { width: 100%; max-width: 860px; margin: 12px auto 0; }
+.forum-hero img { display: block; width: 100%; height: auto; filter: brightness(1.04) contrast(1.06); mix-blend-mode: multiply; }
+.idea { padding-block: 16px 28px; }
 .eyebrow { display: flex; align-items: center; gap: 14px; margin: 0; font: 700 12px/1.5 var(--font); letter-spacing: .14em; text-transform: uppercase; }
-h1 { margin: 28px 0 36px; font: 400 clamp(44px, 6.5vw, 84px)/1.06 var(--font); letter-spacing: -.025em; }
+h1 { margin: 12px 0 18px; font: 400 clamp(38px, 5vw, 64px)/1.05 var(--font); letter-spacing: -.025em; }
 h1 em { color: var(--accent); font-weight: 400; font-style: italic; }
-.idea > p:not(.eyebrow) { max-width: 700px; margin: 0 0 20px; color: var(--muted); font-size: 18px; line-height: 1.8; }
+.idea > p:not(.eyebrow) { max-width: 700px; margin: 0 0 14px; color: var(--muted); font-size: 17px; line-height: 1.7; }
 .idea > p:last-child { margin-bottom: 0; }
 
-.forums { padding-block: 24px 32px; border-top: 1px solid var(--line); }
+.forums { padding-block: 28px 36px; border-top: 1px solid var(--line); }
 .section-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; }
-.location { font-size: 13px; color: var(--muted); }
-.forum-list { margin: 32px 0 0; }
-.forum-event { display: grid; grid-template-columns: minmax(0, 1fr) 280px; grid-template-areas: "summary application" "information information"; gap: 24px 32px; }
-.forum-event + .forum-event { margin-top: 32px; padding-top: 32px; border-top: 1px solid var(--line); }
+.forums .eyebrow { color: var(--accent); font-size: 13px; }
+.location { font-size: 13px; font-weight: 700; letter-spacing: .04em; color: var(--muted); }
+.forum-list { margin: 20px 0 0; }
+.forum-event { display: grid; grid-template-columns: minmax(0, 1fr) 280px; grid-template-areas: "summary application" "information information"; gap: 22px 32px; padding: clamp(22px, 3.2vw, 34px); border: 1px solid #bfd0db; border-top: 4px solid var(--accent); border-radius: 6px; background: #ffffff; box-shadow: 0 10px 28px rgba(40, 87, 117, 0.08); }
+.forum-event + .forum-event { margin-top: 24px; }
 .event-copy { grid-area: summary; }
-.event-status { display: flex; align-items: center; gap: 8px; color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+.event-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.event-badge { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 999px; background: var(--accent); color: var(--paper); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; line-height: 1.2; }
+.event-status { display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px; border-radius: 999px; background: #edf3f7; color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; line-height: 1.2; }
 .event-status > span { flex: none; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
-.forum-event h3 { margin: 12px 0 14px; color: var(--accent); font: 700 clamp(36px, 4vw, 48px)/1.1 var(--font); letter-spacing: -.02em; }
-.forum-event p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.7; }
-.event-meta { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px 28px; }
-.event-support h4, .event-information h4 { margin: 0 0 6px; color: var(--accent); font: 700 23px/1.2 var(--font); }
-.event-support p { font-size: 13px; line-height: 1.6; }
-.event-information { grid-area: information; display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: 28px; }
+.forum-event h3 { margin: 14px 0 14px; color: var(--accent); font: 700 clamp(32px, 3.8vw, 44px)/1.08 var(--font); letter-spacing: -.02em; }
+.forum-event p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.65; }
+.event-meta { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px 32px; }
+.event-schedule { display: flex; flex-direction: column; gap: 2px; }
+.forum-event .event-date { color: var(--ink); font-size: 20px; font-weight: 700; line-height: 1.3; }
+.forum-event .event-venue { color: var(--muted); font-size: 14px; line-height: 1.5; }
+.event-support { padding-left: 20px; border-left: 1px solid var(--line); }
+.event-support h4 { margin: 0 0 3px; color: var(--accent); font: 700 13px/1.3 var(--font); letter-spacing: .08em; text-transform: uppercase; }
+.event-support p { font-size: 14px; line-height: 1.5; }
+.event-information { grid-area: information; display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: 24px 28px; padding-top: 20px; border-top: 1px solid var(--line); }
+.event-information h4 { margin: 0 0 6px; color: var(--accent); font: 700 19px/1.2 var(--font); }
 .event-information p { font-size: 15px; line-height: 1.65; }
-.event-application { grid-area: application; width: 280px; max-width: 100%; margin-top: 30px; }
-.event-application .button { width: 100%; }
-.forum-event .event-note { margin-top: 12px; font-size: 13px; }
+.event-application { grid-area: application; width: 280px; max-width: 100%; align-self: center; }
+.event-application .button { width: 100%; min-height: 56px; padding: 14px 22px; gap: 20px; font-size: 21px; white-space: nowrap; }
+.forum-event .event-note { margin-top: 10px; font-size: 13px; }
 .button { display: inline-flex; flex: none; align-items: center; justify-content: space-between; gap: 32px; max-width: 100%; min-height: 60px; padding: 16px 24px; border: 1px solid var(--accent); background: var(--accent); color: var(--paper); text-decoration: none; font: 400 24px/1.25 var(--font); }
 .button:hover { background: var(--paper); color: var(--accent); }
 .button-arrow { flex: none; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
@@ -81,8 +89,8 @@ h1 em { color: var(--accent); font-weight: 400; font-style: italic; }
 
 @media (max-width: 700px) {
   .page { width: calc(100% - 48px); }
-  .forum-header { padding-block: 24px; gap: 12px; }
-  .forum-identity { gap: 6px; }
+  .forum-header { padding-block: 16px; gap: 12px; }
+  .forum-identity { gap: 4px; }
   .forum-brand { gap: 10px; font-size: 28px; }
   .forum-mark { width: 36px; height: 36px; }
   .park-brand { margin-left: 46px; gap: 7px; }
@@ -90,16 +98,17 @@ h1 em { color: var(--accent); font-weight: 400; font-style: italic; }
   .park-brand span { font-size: 9px; }
   .header-application { min-height: 44px; padding: 10px 12px; font-size: 16px; }
   .header-application .button-arrow { display: none; }
-  .forum-hero { margin-top: 24px; }
-  .idea { padding-block: 28px 32px; }
-  h1 { margin-block: 24px 28px; font-size: clamp(40px, 7.3vw, 52px); }
+  .forum-hero { margin-top: 16px; }
+  .idea { padding-block: 18px 24px; }
+  h1 { margin-block: 12px 18px; font-size: clamp(36px, 7.3vw, 48px); }
   .idea > p:not(.eyebrow) { font-size: 16px; }
-  .forums { padding-block: 20px 24px; }
-  .forum-list { margin-top: 32px; }
-  .forum-event { grid-template-columns: minmax(0, 1fr); grid-template-areas: "summary" "information" "application"; gap: 24px; }
-  .event-information { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .forums { padding-block: 22px 28px; }
+  .forum-list { margin-top: 18px; }
+  .forum-event { grid-template-columns: minmax(0, 1fr); grid-template-areas: "summary" "information" "application"; gap: 20px; padding: 20px; }
+  .event-support { padding-left: 0; border-left: 0; }
+  .event-information { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; padding-top: 18px; }
   .event-description { grid-column: 1 / -1; }
-  .event-application { margin-top: 0; }
+  .event-application { width: 100%; margin-top: 0; }
   .membership { flex-direction: column; align-items: flex-start; gap: 8px; padding-block: 16px 24px; }
 }
 

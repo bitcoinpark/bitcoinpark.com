@@ -10,13 +10,13 @@
   const memberChoice = 'I am a Bitcoin Park Member';
   let pending = false;
 
-  function revealApplication() {
+  function scrollToApplication() {
     section.hidden = false;
-    document.getElementById('apply-title').focus({ preventScroll: true });
     section.scrollIntoView({
       behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
       block: 'start'
     });
+    document.getElementById('apply-title').focus({ preventScroll: true });
   }
 
   function updateMembership() {
@@ -36,15 +36,14 @@
   }
 
   for (const link of document.querySelectorAll('[data-application-link]')) {
-    // The original Google Form URL remains a fallback when JavaScript is unavailable.
     link.href = '#apply';
     link.setAttribute('aria-controls', 'apply');
-    link.querySelector('path').setAttribute('d', 'M16 5v22M6 17l10 10 10-10');
+    link.querySelector('path')?.setAttribute('d', 'M16 5v22M6 17l10 10 10-10');
     link.addEventListener('click', event => {
       if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       if (window.location.hash !== '#apply') window.history.pushState(null, '', '#apply');
-      revealApplication();
+      scrollToApplication();
     });
   }
 
@@ -80,12 +79,12 @@
   });
 
   window.addEventListener('hashchange', () => {
-    if (window.location.hash === '#apply') revealApplication();
+    if (window.location.hash === '#apply') scrollToApplication();
   });
   window.addEventListener('pageshow', () => {
     restoreForm();
     updateMembership();
   });
   updateMembership();
-  if (window.location.hash === '#apply') revealApplication();
+  if (window.location.hash === '#apply') scrollToApplication();
 })();

@@ -1,10 +1,12 @@
 /* Match the City page's native form presentation without changing the Forum layout. */
 .attendance { padding-block: 24px 32px; border-top: 1px solid var(--line); scroll-margin-top: 20px; }
 .attendance[hidden], .attendance [hidden] { display: none !important; }
-.attendance h2 { margin: 0 0 16px; color: var(--accent); font: 400 clamp(30px, 4vw, 40px)/1.15 var(--font); }
+.attendance h2 { margin: 0 0 14px; color: var(--accent); font: 400 clamp(30px, 4vw, 40px)/1.15 var(--font); }
+.attendance h2:focus:not(:focus-visible) { outline: none; }
+.attendance h2:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .attendance > p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.7; }
 .attendance .application-note { margin-top: 16px; color: var(--muted); font-size: 14px; line-height: 1.7; }
-.attendance-form { margin-top: 24px; padding: clamp(16px, 3vw, 32px); border: 1px solid var(--line); border-radius: 4px; }
+.attendance-form { margin-top: 24px; padding: clamp(18px, 3vw, 32px); border: 1px solid #bfd0db; border-radius: 6px; background: #ffffff; }
 .attendance-form > .application-note:first-of-type { margin: 0 0 24px; }
 .application-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .application-field-wide { grid-column: 1 / -1; }
