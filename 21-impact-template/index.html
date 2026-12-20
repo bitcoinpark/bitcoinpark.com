@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#131110">
+  <title>Grant Impact Report — XXI Labs</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style id="gate-styles">
+    @font-face { font-family: Newsreader; src: url("fonts/Newsreader-400-700.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+    @font-face { font-family: Inter; src: url("fonts/Inter-400-700.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+    @font-face { font-family: "IBM Plex Mono"; src: url("fonts/IBMPlexMono-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #131110;
+      color: #f5f2ec;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .gate-stage {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 20px;
+      background-image: radial-gradient(circle at 50% 0%, rgba(224, 90, 30, 0.14), transparent 56%);
+    }
+    .gate-card {
+      width: 100%;
+      max-width: 440px;
+      background: #1b1816;
+      border: 1px solid rgba(245, 242, 236, 0.14);
+      border-radius: 6px;
+      padding: 40px 34px 34px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.5);
+      text-align: center;
+    }
+    .gate-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.32em;
+      font: 400 2rem/1 Newsreader, Georgia, "Times New Roman", serif;
+      letter-spacing: -0.055em;
+      color: #f5f2ec;
+      margin: 0 0 22px;
+    }
+    .gate-lockup span {
+      font: 500 0.81rem/1 Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: 0.19em;
+    }
+    .gate-kicker {
+      font: 400 0.71rem/1.4 "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: #e05a1e;
+      margin: 0 0 10px;
+    }
+    .gate-title {
+      font: 400 2.15rem/1.1 Newsreader, Georgia, "Times New Roman", serif;
+      letter-spacing: -0.035em;
+      margin: 0 0 12px;
+      color: #f5f2ec;
+    }
+    .gate-sub {
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: #a8a49b;
+      margin: 0 0 26px;
+    }
+    .gate-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-align: left;
+    }
+    .gate-label {
+      font: 400 0.71rem/1.4 "IBM Plex Mono", ui-monospace, monospace;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #a8a49b;
+    }
+    .gate-input {
+      width: 100%;
+      padding: 13px 14px;
+      border-radius: 4px;
+      border: 1px solid rgba(245, 242, 236, 0.18);
+      background: #110f0e;
+      color: #f5f2ec;
+      font: 400 0.95rem/1.4 "IBM Plex Mono", ui-monospace, monospace;
+      outline: none;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .gate-input:focus {
+      border-color: #e05a1e;
+      box-shadow: 0 0 0 3px rgba(224, 90, 30, 0.18);
+    }
+    .gate-btn {
+      margin-top: 4px;
+      width: 100%;
+      padding: 13px 18px;
+      border: none;
+      border-radius: 4px;
+      background: #f5f2ec;
+      color: #131110;
+      font: 600 0.875rem/1.25 Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+      cursor: pointer;
+      transition: background-color 0.16s ease, transform 0.12s ease;
+    }
+    .gate-btn:hover { background: #ffdbbf; }
+    .gate-btn:active { transform: translateY(1px); }
+    .gate-btn:disabled { opacity: 0.6; cursor: wait; }
+    .gate-error {
+      min-height: 20px;
+      margin: 4px 0 0;
+      font-size: 0.84rem;
+      color: #f87171;
+      text-align: center;
+    }
+    .gate-foot {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(245, 242, 236, 0.1);
+      font: 400 0.68rem/1.4 "IBM Plex Mono", ui-monospace, monospace;
+      letter-spacing: 0.06em;
+      color: #8b867d;
+    }
+  </style>
+</head>
+<body>
+  <div class="gate-stage" id="gate-root">
+    <div class="gate-card">
+      <div class="gate-lockup" aria-label="XXI Labs">XXI <span>LABS</span></div>
+      <p class="gate-kicker">Prepared for XXI Labs · Private Template</p>
+      <h1 class="gate-title">Grant Impact Report</h1>
+      <p class="gate-sub">Enter the access password to view this template and download the Markdown edition.</p>
+      <form class="gate-form" id="gate-form" autocomplete="off">
+        <label class="gate-label" for="gate-pw">Access Password</label>
+        <input
+          type="password"
+          id="gate-pw"
+          class="gate-input"
+          placeholder="Enter password"
+          required
+          autofocus
+          autocomplete="current-password"
+        >
+        <button type="submit" class="gate-btn" id="gate-submit">Unlock Template →</button>
+        <p class="gate-error" id="gate-error" role="alert" aria-live="polite"></p>
+      </form>
+      <div class="gate-foot">AES-256-GCM Encrypted · Private Grant Template</div>
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    const PBKDF2_ITERS = 200000;
+    const SESSION_KEY = "xxi_impact_template_key";
+    const form = document.getElementById('gate-form');
+    const pwInput = document.getElementById('gate-pw');
+    const submitBtn = document.getElementById('gate-submit');
+    const errEl = document.getElementById('gate-error');
+
+    let payloadBufCache = null;
+
+    async function getPayloadBuf() {
+      if (payloadBufCache) return payloadBufCache;
+      const res = await fetch('./payload.enc?t=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) throw new Error('Unable to load encrypted template.');
+      payloadBufCache = new Uint8Array(await res.arrayBuffer());
+      return payloadBufCache;
+    }
+
+    function bytesToHex(bytes) {
+      return Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    async function deriveKey(password, salt) {
+      const baseKey = await crypto.subtle.importKey(
+        'raw',
+        new TextEncoder().encode(password),
+        'PBKDF2',
+        false,
+        ['deriveKey']
+      );
+      return crypto.subtle.deriveKey(
+        { name: 'PBKDF2', salt, iterations: PBKDF2_ITERS, hash: 'SHA-256' },
+        baseKey,
+        { name: 'AES-GCM', length: 256 },
+        true,
+        ['decrypt']
+      );
+    }
+
+    async function importStoredKey(b64) {
+      const raw = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+      return crypto.subtle.importKey('raw', raw, { name: 'AES-GCM' }, false, ['decrypt']);
+    }
+
+    async function decryptAndMount(aesKey) {
+      const buf = await getPayloadBuf();
+      const saltHex = bytesToHex(buf.slice(0, 16));
+      const iv = buf.slice(16, 28);
+      const data = buf.slice(28);
+      const plainBuf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, aesKey, data);
+      const bundle = JSON.parse(new TextDecoder().decode(plainBuf));
+
+      // Decrypt binary assets (e.g. ridge.png) into Blob URLs before mounting the DOM
+      const assets = Array.isArray(bundle.assets) ? bundle.assets : [];
+      const assetUrls = {};
+      await Promise.all(
+        assets.map(async (asset) => {
+          const res = await fetch('./' + encodeURIComponent(asset.file) + '.enc?v=' + saltHex, { cache: 'no-cache' });
+          if (!res.ok) throw new Error('Unable to load encrypted asset: ' + asset.file);
+          const enc = new Uint8Array(await res.arrayBuffer());
+          const assetIv = enc.slice(0, 12);
+          const assetPlain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: assetIv }, aesKey, enc.slice(12));
+          assetUrls[asset.file] = URL.createObjectURL(new Blob([assetPlain], { type: asset.mime || 'application/octet-stream' }));
+        })
+      );
+
+      // Build decrypted Markdown download Blob URL
+      const mdBlobUrl = typeof bundle.markdown === 'string'
+        ? URL.createObjectURL(new Blob([bundle.markdown], { type: 'text/markdown;charset=utf-8' }))
+        : null;
+
+      // Persist session key + salt for tab reloads
+      try {
+        const exported = await crypto.subtle.exportKey('raw', aesKey);
+        const b64 = btoa(String.fromCharCode(...new Uint8Array(exported)));
+        sessionStorage.setItem(SESSION_KEY, JSON.stringify({ saltHex, b64 }));
+      } catch (_) {}
+
+      // Prepare DOM offscreen so encrypted asset URLs are wired before insertion (zero 404s)
+      const tpl = document.createElement('template');
+      tpl.innerHTML = bundle.bodyHtml;
+      tpl.content.querySelectorAll('img[data-enc-asset]').forEach((img) => {
+        const file = img.getAttribute('data-enc-asset');
+        if (assetUrls[file]) {
+          img.setAttribute('src', assetUrls[file]);
+        }
+        img.removeAttribute('data-enc-asset');
+      });
+      if (mdBlobUrl) {
+        tpl.content.querySelectorAll('a[href="report-template.md"], a[href="./report-template.md"]').forEach((link) => {
+          link.setAttribute('href', mdBlobUrl);
+          if (!link.hasAttribute('download')) link.setAttribute('download', 'report-template.md');
+        });
+      }
+
+      document.title = bundle.title || document.title;
+
+      const gateStyle = document.getElementById('gate-styles');
+      if (gateStyle) gateStyle.remove();
+
+      const reportStyle = document.createElement('style');
+      reportStyle.id = 'report-styles';
+      reportStyle.textContent = bundle.css;
+      document.head.appendChild(reportStyle);
+
+      document.body.replaceChildren(tpl.content);
+
+      const runner = new Function(bundle.js);
+      runner();
+
+      if (location.hash) {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target) target.scrollIntoView();
+      } else {
+        window.scrollTo(0, 0);
+      }
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const pw = pwInput.value.trim();
+      if (!pw) return;
+      errEl.textContent = '';
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Unlocking…';
+
+      try {
+        const buf = await getPayloadBuf();
+        const salt = buf.slice(0, 16);
+        const key = await deriveKey(pw, salt);
+        await decryptAndMount(key);
+      } catch (err) {
+        errEl.textContent = 'Incorrect password. Please try again.';
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Unlock Template →';
+        pwInput.focus();
+        pwInput.select();
+      }
+    });
+
+    (async () => {
+      try {
+        const rawSaved = sessionStorage.getItem(SESSION_KEY);
+        if (!rawSaved) return;
+        const parsed = JSON.parse(rawSaved);
+        if (!parsed || !parsed.b64 || !parsed.saltHex) {
+          sessionStorage.removeItem(SESSION_KEY);
+          return;
+        }
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Opening…';
+        const buf = await getPayloadBuf();
+        if (bytesToHex(buf.slice(0, 16)) !== parsed.saltHex) {
+          sessionStorage.removeItem(SESSION_KEY);
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Unlock Template →';
+          return;
+        }
+        const key = await importStoredKey(parsed.b64);
+        await decryptAndMount(key);
+      } catch (_) {
+        sessionStorage.removeItem(SESSION_KEY);
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Unlock Template →';
+      }
+    })();
+  })();
+  </script>
+</body>
+</html>
